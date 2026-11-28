@@ -2,31 +2,49 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
 }
 
 body {
-  background-color: #f0f3f7;
+  min-height: 100vh;
+  isolation: isolate;
+  background-color: #fff;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse at 86% 16%, #dbe6ffa1, transparent 38%),
+    radial-gradient(ellipse at 10% 55%, #ffe2eb8f, transparent 36%),
+    radial-gradient(ellipse at 75% 90%, #daf1e6cf, transparent 34%);
+}
+
+/* body {
+  background-color: #f0f3f729;
   color: #333;
   line-height: 1.6;
   padding: 30px;
-}
+} */
 
 h1 {
-  color: #3a3a3a;
-  font-size: 1.8rem;
+  color: #000000;
+  font-size: 1.6rem;
   margin-bottom: 5px;
   letter-spacing: 1px;
 }
 
 h2 {
-  color: #565ebb;
+  color: #212121;
   font-size: 1rem;
   font-weight: 400;
 }
 
 h3 {
-  color: #565ebb;
+  color: #212121;
   font-size: 1.1rem;
   margin-bottom: 15px;
   position: relative;
@@ -40,23 +58,24 @@ h3::before {
   top: 2px;
   height: 20px;
   width: 4px;
-  background: #565ebb;
+  background: #212121;
   border-radius: 3px;
 }
 
-
 p {
+  color: #2c2c2c;
   font-size: smaller;
 }
 
 span {
-  font-size: smaller;
+  color: #3a3a3a;
+  font-size: 12px;
 }
 
 a {
   text-decoration: none;
   display: block;
-  color: inherit;
+  color: #212121 !important;
 }
 
 .resume-container {
@@ -68,9 +87,10 @@ a {
 }
 
 .neumorph-card {
-  background: #f0f3f7;
+  background: #ffffff91;
   border-radius: 20px;
-  box-shadow: 8px 8px 16px #d9dde3,
+  box-shadow:
+    8px 8px 16px #d9dde32b,
     -8px -8px 16px #ffffff;
   padding: 30px;
   margin-bottom: 30px;
@@ -79,9 +99,10 @@ a {
 }
 
 .neumorph-button {
-  background: #f0f3f7;
+  background: #d9dde31c;
   border-radius: 20px;
-  box-shadow: 8px 8px 16px #d9dde3,
+  box-shadow:
+    8px 8px 16px #ededed,
     -8px -8px 16px #ffffff;
   padding: 15px;
   transition: all 0.3s ease;
@@ -95,7 +116,8 @@ a {
 }
 
 .neumorph-button:hover {
-  box-shadow: inset 4px 4px 8px #d9dde3,
+  box-shadow:
+    inset 4px 4px 8px #d9dde3,
     inset -4px -4px 8px #ffffff;
 }
 
@@ -107,13 +129,14 @@ a {
 }
 
 .profile-img {
-  width: 150px;
-  height: 150px;
+  width: 130px;
+  height: 130px;
   border-radius: 50%;
   object-fit: cover;
   margin: 0 auto 20px;
   border: 5px solid #f0f3f7;
-  box-shadow: 5px 5px 10px #d9dde3,
+  box-shadow:
+    5px 5px 10px #d9dde3,
     -5px -5px 10px #ffffff,
     inset 3px 3px 5px rgba(0, 0, 0, 0.1);
 }
@@ -132,15 +155,16 @@ a {
   width: 30px;
   height: 30px;
   border-radius: 50%;
-  background: #f0f3f7;
-  box-shadow: 3px 3px 6px #d9dde3,
+  background: #ffffff24;
+  box-shadow:
+    3px 3px 6px #d9dde352,
     -3px -3px 6px #ffffff;
   display: flex;
   justify-content: center;
   align-items: center;
   margin-right: 10px;
   font-size: 14px;
-  color: #565ebb;
+  color: #212121;
 }
 
 .main-content {
@@ -163,7 +187,7 @@ a {
 
 .company {
   font-weight: 500;
-  color: #565ebb;
+  color: #212121;
   margin-bottom: 5px;
 }
 
@@ -175,7 +199,7 @@ a {
 
 .footer-description {
   font-size: small;
-  color: #565ebb;
+  color: #3a3a3a;
 }
 
 .skills {
@@ -185,19 +209,21 @@ a {
 }
 
 .skill-tag {
-  background: #f0f3f7;
+  background: #f0f3f729;
   border-radius: 15px;
   padding: 5px 15px;
-  box-shadow: 3px 3px 6px #d9dde3,
+  box-shadow:
+    3px 3px 6px #ededed,
     -3px -3px 6px #ffffff;
   font-size: 0.9rem;
   font-size: smaller;
 }
 
 .neumorph-nav {
-  background: #f0f3f7;
+  background: #ffffff91;
   border-radius: 20px;
-  box-shadow: 8px 8px 16px #d9dde3,
+  box-shadow:
+    8px 8px 16px #d9dde352,
     -8px -8px 16px #ffffff;
   padding: 10px 30px;
   margin-bottom: 30px;
@@ -217,27 +243,29 @@ a {
 
 .nav-links a {
   text-decoration: none;
-  color: #565ebb;
   padding: 8px 15px;
   border-radius: 15px;
   transition: all 0.3s ease;
   font-size: smaller;
   font-weight: bold;
+  color: #1b1b1b !important;
 }
 
 .nav-links a:hover {
-  box-shadow: inset 4px 4px 8px #d9dde3,
+  box-shadow:
+    inset 4px 4px 8px #d9dde3,
     inset -4px -4px 8px #ffffff;
-  color: #565ebb;
+  /* color: #565ebb; */
   font-weight: bold;
 }
 
 .neumorph-footer {
-  background: #f0f3f7;
+  background: #ffffff8c;
   border-radius: 20px;
-  box-shadow: 8px 8px 16px #d9dde3,
+  box-shadow:
+    8px 8px 16px #d9dde317,
     -8px -8px 16px #ffffff;
-  padding: 20px 30px;
+  padding: 15px 30px;
   width: 100%;
   max-width: 900px;
   margin-left: auto;
@@ -248,29 +276,31 @@ a {
 .social-links {
   display: flex;
   justify-content: center;
+  margin-bottom: 5px;
 }
 
 .social-links a {
   width: 40px;
   height: 40px;
   border-radius: 50%;
-  background: #f0f3f7;
-  box-shadow: 3px 3px 6px #d9dde3,
+  background: #f0f3f766;
+  box-shadow:
+    3px 3px 6px #d9dde3,
     -3px -3px 6px #ffffff;
   display: flex;
   align-items: center;
   justify-content: center;
   color: #565ebb;
   transition: all 0.3s ease;
-  margin: 10px
+  margin: 10px;
 }
 
 .social-links a:hover {
-  box-shadow: inset 3px 3px 6px #d9dde3,
+  box-shadow:
+    inset 3px 3px 6px #d9dde3,
     inset -3px -3px 6px #ffffff;
   transform: translateY(2px);
 }
-
 
 .subtitle {
   color: #565ebb;
@@ -290,7 +320,8 @@ a {
 }
 
 .project-card:hover {
-  box-shadow: inset 4px 4px 8px #d9dde3,
+  box-shadow:
+    inset 4px 4px 8px #d9dde3,
     inset -4px -4px 8px #ffffff;
   cursor: pointer;
 }
@@ -301,7 +332,8 @@ a {
   border-radius: 15px;
   object-fit: cover;
   margin-bottom: 20px;
-  box-shadow: 5px 5px 10px #d9dde3,
+  box-shadow:
+    5px 5px 10px #d9dde3,
     -5px -5px 10px #ffffff;
 }
 
@@ -330,7 +362,8 @@ a {
   background: #f0f3f7;
   border-radius: 15px;
   padding: 4px 12px;
-  box-shadow: 3px 3px 6px #d9dde3,
+  box-shadow:
+    3px 3px 6px #d9dde3,
     -3px -3px 6px #ffffff;
   font-size: 0.8rem;
   color: #565ebb;
@@ -339,7 +372,8 @@ a {
 .repo-button {
   background: #f0f3f7;
   border-radius: 15px;
-  box-shadow: 5px 5px 10px #d9dde3,
+  box-shadow:
+    5px 5px 10px #d9dde3,
     -5px -5px 10px #ffffff;
   padding: 10px 15px;
   transition: all 0.3s ease;
@@ -355,10 +389,10 @@ a {
 }
 
 .repo-button:hover {
-  box-shadow: inset 4px 4px 8px #d9dde3,
+  box-shadow:
+    inset 4px 4px 8px #d9dde3,
     inset -4px -4px 8px #ffffff;
 }
-
 
 .container {
   max-width: 900px;
@@ -382,12 +416,13 @@ a {
 }
 
 .contact-form {
-  background: #f0f3f7;
+  background: #ffffff8a;
   border-radius: 20px;
-  box-shadow: 8px 8px 16px #d9dde3,
+  box-shadow:
+    8px 8px 16px #d9dde342,
     -8px -8px 16px #ffffff;
   padding: 30px;
-  margin-bottom: 30px;
+  margin: 0 0 40px 0;
 }
 
 .form-group {
@@ -397,7 +432,7 @@ a {
 .form-label {
   display: block;
   margin-bottom: 8px;
-  color: #565ebb;
+  color: rgb(85, 85, 85);
   font-weight: bold;
   font-size: smaller;
 }
@@ -407,9 +442,10 @@ a {
   width: 100%;
   padding: 12px 15px;
   border: none;
-  background: #f0f3f7;
+  background: #f0f3f73b;
   border-radius: 15px;
-  box-shadow: inset 4px 4px 8px #d9dde3,
+  box-shadow:
+    inset 4px 4px 8px #d9dde3a3,
     inset -4px -4px 8px #ffffff;
   font-size: 1rem;
   color: #333;
@@ -419,7 +455,8 @@ a {
 .form-input:focus,
 .form-textarea:focus {
   outline: none;
-  box-shadow: inset 6px 6px 12px #d9dde3,
+  box-shadow:
+    inset 6px 6px 12px #d9dde3,
     inset -6px -6px 12px #ffffff;
 }
 
@@ -429,22 +466,24 @@ a {
 }
 
 .submit-btn {
-  background: #f0f3f7;
+  background: #f0f3f729;
   border: none;
   border-radius: 15px;
-  box-shadow: 5px 5px 10px #d9dde3,
+  box-shadow:
+    5px 5px 10px #d9dde375,
     -5px -5px 10px #ffffff;
   padding: 12px 25px;
   font-size: smaller;
   font-weight: 600;
-  color: #565ebb;
+  color: rgb(41, 41, 41);
   cursor: pointer;
   transition: all 0.3s ease;
   display: inline-block;
 }
 
 .submit-btn:hover {
-  box-shadow: inset 4px 4px 8px #d9dde3,
+  box-shadow:
+    inset 4px 4px 8px #d9dde3,
     inset -4px -4px 8px #ffffff;
 }
 
@@ -458,7 +497,8 @@ a {
 .contact-info-card {
   background: #f0f3f7;
   border-radius: 20px;
-  box-shadow: 8px 8px 16px #d9dde3,
+  box-shadow:
+    8px 8px 16px #d9dde330,
     -8px -8px 16px #ffffff;
   padding: 20px;
   flex: 1;
@@ -509,9 +549,11 @@ a {
 
 .project-card {
   width: 100%;
-  background: #f0f3f7;
+  background: #ffffff8a;
   border-radius: 20px;
-  box-shadow: 8px 8px 16px #d9dde3, -8px -8px 16px #ffffff;
+  box-shadow:
+    8px 8px 16px #e6e8ea3d,
+    -8px -8px 16px #ffffff;
   padding: 25px;
   height: 100%;
   display: flex;
@@ -522,7 +564,9 @@ a {
 .repo-button {
   background: #f0f3f7;
   border-radius: 15px;
-  box-shadow: 5px 5px 10px #d9dde3, -5px -5px 10px #ffffff;
+  box-shadow:
+    5px 5px 10px #d9dde3,
+    -5px -5px 10px #ffffff;
   padding: 10px 15px;
   transition: all 0.3s ease;
   text-align: center;
@@ -537,7 +581,9 @@ a {
 }
 
 .repo-button:hover {
-  box-shadow: inset 4px 4px 8px #d9dde3, inset -4px -4px 8px #ffffff;
+  box-shadow:
+    inset 4px 4px 8px #d9dde3,
+    inset -4px -4px 8px #ffffff;
 }
 
 .menu-toggle {
@@ -549,7 +595,7 @@ a {
 .hamburger {
   width: 25px;
   height: 3px;
-  background: #565ebb;
+  background: #262626;
   display: block;
   position: relative;
   transition: all 0.3s ease;
@@ -557,11 +603,11 @@ a {
 
 .hamburger:before,
 .hamburger:after {
-  content: '';
+  content: "";
   position: absolute;
   width: 25px;
   height: 3px;
-  background: #565ebb;
+  background: #262626;
   transition: all 0.3s ease;
 }
 
@@ -574,6 +620,9 @@ a {
 }
 
 @media (max-width: 768px) {
+  .resume-container {
+    margin: 1rem;
+  }
   .menu-toggle {
     display: block;
     position: absolute;
