@@ -18,9 +18,9 @@ body::before {
   z-index: -1;
   pointer-events: none;
   background:
-    radial-gradient(ellipse at 86% 16%, #dbe6ffa1, transparent 38%),
-    radial-gradient(ellipse at 10% 55%, #ffe2eb8f, transparent 36%),
-    radial-gradient(ellipse at 75% 90%, #daf1e6cf, transparent 34%);
+    radial-gradient(ellipse at 86% 16%, #dbe6ff, transparent 38%),
+    radial-gradient(ellipse at 10% 55%, #ffe2eb, transparent 36%),
+    radial-gradient(ellipse at 75% 90%, #daf1e6, transparent 34%);
 }
 
 /* body {
@@ -148,7 +148,7 @@ a {
 .contact-item {
   display: flex;
   align-items: center;
-  margin-bottom: 5px;
+  /* margin-bottom: 5px; */
 }
 
 .contact-icon {
@@ -211,7 +211,7 @@ a {
 .skill-tag {
   background: #f0f3f729;
   border-radius: 15px;
-  padding: 5px 15px;
+  padding: 5px 10px;
   box-shadow:
     3px 3px 6px #ededed,
     -3px -3px 6px #ffffff;
@@ -229,8 +229,7 @@ a {
   margin-bottom: 30px;
   width: 100%;
   max-width: 900px;
-  margin-left: auto;
-  margin-right: auto;
+  margin: 20px auto 20px auto;
   position: relative;
 }
 
@@ -249,6 +248,7 @@ a {
   font-size: smaller;
   font-weight: bold;
   color: #1b1b1b !important;
+  font-size: 12px;
 }
 
 .nav-links a:hover {
